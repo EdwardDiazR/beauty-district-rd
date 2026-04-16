@@ -61,7 +61,7 @@ const Navbar = () => {
           </div>
         </div>
 
-        {/* Desktop Categories (Debajo del logo para look editorial) */}
+        {/* Desktop Categories (Debajo del logo para look editorial)
         <div className="hidden lg:flex justify-center pb-4 space-x-12">
           {navLinks.map((link) => (
             <Link
@@ -72,7 +72,7 @@ const Navbar = () => {
               {link.name}
             </Link>
           ))}
-        </div>
+        </div> */}
       </div>
 
       {/* Mobile Menu */}
