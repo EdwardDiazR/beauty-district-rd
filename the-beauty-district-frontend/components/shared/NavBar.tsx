@@ -18,7 +18,7 @@ const Navbar = () => {
   return (
     <nav className="fixed w-full z-50 bg-white/90 backdrop-blur-sm border-b border-gray-100">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between min-h-20 max-h-30">
           
           {/* Buscador - Visible en Desktop */}
           <div className="hidden lg:flex flex-1 items-center">
@@ -29,11 +29,11 @@ const Navbar = () => {
 
           {/* Logo Central (Efecto minimalista y unisex) */}
           <div className="flex-shrink-0 flex justify-center flex-1">
-            <Link href="/" className="group flex flex-col items-center">
-              <span className="text-2xl font-light tracking-[0.3em] uppercase text-gray-900 group-hover:opacity-70 transition-opacity">
+            <Link href="/" className="group flex flex-col items-center md:items-left">
+              <span className="sm:text-lg lg:text-2xl font-light tracking-[0.3em] uppercase text-gray-900 group-hover:opacity-70 transition-opacity">
                 The Beauty District
               </span>
-              <span className="text-[10px] tracking-[0.1em] text-gray-400 uppercase -mt-1">
+              <span className="lg:text-[10px] tracking-[0.1em] text-gray-500 uppercase mt-1 sm: hidden">
                 Beauty & Maquillaje
               </span>
             </Link>
